@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.factorial-container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    min-width: 400px;
+    text-align: center;
+}
+
+.title {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.number-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.number-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.calculate-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 1.5rem;
+}
+
+.calculate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.calculate-btn:active {
+    transform: translateY(0);
+}
+
+.result-container {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-left: 4px solid #667eea;
+}
+
+.result-text {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 0;
+}
+
+.result-value {
+    font-weight: bold;
+    color: #667eea;
+    word-break: break-all;
+}
+
+.error {
+    color: #e74c3c;
+    background: #fdf2f2;
+    border-left-color: #e74c3c;
+}
+
+.calculation-steps {
+    margin-top: 1rem;
+    padding: 1.2rem;
+    background: linear-gradient(135deg, rgba(240, 248, 255, 0.8) 0%, rgba(232, 245, 232, 0.6) 100%);
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid rgba(168, 230, 207, 0.3);
+}
+
+.steps-title {
+    font-weight: bold;
+    margin-bottom: 0.7rem;
+    color: #4a7c59;
+}
+
+.step {
+    font-family: 'Courier New', monospace;
+    color: #388e3c;
+    margin: 0.3rem 0;
+    padding: 0.2rem;
+}
